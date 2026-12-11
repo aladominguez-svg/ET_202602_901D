@@ -34,4 +34,4 @@ print("Ingrese precio:",320000)
 print("Ingrese cupos")
 
 int(input("Ingrese opcion 6."))
-print("Programa finalizado")
+print("PROGRAMA FINALIZADO")
